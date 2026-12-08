@@ -8,6 +8,7 @@
     <meta name="mobile-web-app-capable" content="yes">
     <%= turbo_refreshes_with method: :morph, scroll: :preserve %>
     <meta name="turbo-prefetch" content="false">
+    <meta name="slack-team" content="<%= slack_team_id %>">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
 

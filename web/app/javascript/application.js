@@ -2,3 +2,4 @@
 import "@hotwired/turbo-rails"
 import "turbo_actions"
 import "controllers"
+import "lib/slack_app"

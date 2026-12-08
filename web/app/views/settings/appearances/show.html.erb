@@ -1,11 +1,31 @@
 <% content_for :page_title, "Appearance" %>
 
-<div class="card card-flush appearance" data-controller="theme">
-  <div class="card-head">
-    <div>
-      <h2 class="card-title">Theme</h2>
-      <p class="card-sub" data-theme-target="name"></p>
+<div class="grid g-1">
+  <div class="card card-flush appearance" data-controller="theme">
+    <div class="card-head">
+      <div>
+        <h2 class="card-title">Theme</h2>
+        <p class="card-sub" data-theme-target="name"></p>
+      </div>
+    </div>
+    <%= render "accounts/theme" %>
+  </div>
+
+  <div class="card card-flush">
+    <div class="card-head">
+      <div>
+        <h2 class="card-title">Slack links</h2>
+        <p class="card-sub">Open Slack links in the desktop app instead of the browser.</p>
+      </div>
+    </div>
+    <div class="setlist">
+      <label class="setline">
+        <span class="setname">Open in Slack app</span>
+        <span class="setval">
+          <input type="checkbox" class="switch" role="switch"
+                 data-controller="slack-app" data-action="slack-app#toggle">
+        </span>
+      </label>
     </div>
   </div>
-  <%= render "accounts/theme" %>
 </div>

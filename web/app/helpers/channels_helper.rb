@@ -164,7 +164,11 @@ module ChannelsHelper
     time.to_date.strftime("%-d %b %Y")
   end
 
+  def slack_team_id
+    ENV.fetch("SLACK_TEAM_ID", "T0266FRGM")
+  end
+
   def slack_channel_url(channel_id)
-    "https://app.slack.com/client/#{ENV.fetch("SLACK_TEAM_ID", "T0266FRGM")}/#{channel_id}"
+    "https://app.slack.com/client/#{slack_team_id}/#{channel_id}"
   end
 end
